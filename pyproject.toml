@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "termvideo"
+version = "0.1.0"
+description = "A monochrome ASCII video player for the terminal."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+    { name = "Ali Ashraf" },
+]
+dependencies = []
+
+[project.scripts]
+termvideo = "termvideo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
